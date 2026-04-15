@@ -1,11 +1,16 @@
 package com.pluralsight;
 
 import java.util.regex.Pattern;
+import java.util.Scanner;
 
 public class Main {
     public static void main(String[] args){
+
+        Scanner scanner = new Scanner(System.in);
+
         // string contains"team1|team2|team1Score|team2Score
-        String gameScore = "Slytherin:Gryffindor|23:59";
+        System.out.print("What is your team1:team2|score1:score2? ");
+        String gameScore = scanner.nextLine();
         String[] team = gameScore.split("[:|]");
 
         if(team.length != 4){
